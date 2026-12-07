@@ -1,0 +1,11 @@
+src/test/resources/testdata/users.json
+target/
+reports/
+screenshots/
+test-output/
+mvn-run.log
+.idea/
+*.iml
+.classpath
+.project
+.settings/

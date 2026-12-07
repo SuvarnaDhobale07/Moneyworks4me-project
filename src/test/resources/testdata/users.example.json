@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy to users.json and fill in. users.json is git-ignored. expectedPlans = words that must appear in an ACTIVE 'Plan Subscribed' name on My Account. accountType empty = no check.",
+  "SAPPHIRE_CONC":                      { "email": "user1@example.com", "password": "******", "plan": "Sapphire Conc", "accountType": "Subscriber", "expectedPlans": ["Sapphire Concentrated"] },
+  "SAPPHIRE_CONC_DIVERS":               { "email": "user2@example.com", "password": "******", "plan": "Sapphire Conc + Divers", "accountType": "Subscriber", "expectedPlans": ["Sapphire Concentrated", "Sapphire Diversified"] },
+  "SAPPHIRE_CONC_DIVERS_SUPERSTAR_AMP": { "email": "user3@example.com", "password": "******", "plan": "Sapphire Conc + Divers + Superstar AMP", "accountType": "Subscriber", "expectedPlans": ["Sapphire Concentrated", "Sapphire Diversified", "Superstar AMP"] },
+  "SAPPHIRE_CONC_CORE_SUPERSTAR":       { "email": "user4@example.com", "password": "******", "plan": "Sapphire Conc + Core Superstar", "accountType": "Subscriber", "expectedPlans": ["Sapphire Concentrated", "Core Superstar"] },
+  "OMEGA":                              { "email": "user5@example.com", "password": "******", "plan": "Omega", "accountType": "Subscriber", "expectedPlans": ["Omega"] },
+  "REGISTERED_USER":                    { "email": "user6@example.com", "password": "******", "plan": "Registered User", "accountType": "", "expectedPlans": [] },
+  "OMEGA_SUPERSTAR_AMP":                { "email": "user7@example.com", "password": "******", "plan": "Omega + Superstar AMP", "accountType": "Subscriber", "expectedPlans": ["Omega", "Superstar AMP"] },
+  "OMEGA_SAPPHIRE_CONC_DIVERS":         { "email": "user8@example.com", "password": "******", "plan": "Omega + Sapphire Conc + Divers", "accountType": "Subscriber", "expectedPlans": ["Omega", "Sapphire Concentrated", "Sapphire Diversified"] }
+}

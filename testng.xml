@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MoneyWorks4Me Suite" verbose="1">
+    <test name="MoneyWorks4Me BDD Tests">
+        <classes>
+            <class name="com.moneyworks4me.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>
