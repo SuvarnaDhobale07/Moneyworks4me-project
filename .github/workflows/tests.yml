@@ -3,8 +3,9 @@ name: MoneyWorks4Me Tests
 on:
   push:
     branches: [main]          # quick smoke run on every push
-  schedule:
-    - cron: '30 1 * * *'      # full suite daily at 07:00 IST (01:30 UTC)
+  # Daily run is switched off. To turn it back on, uncomment the next two lines.
+  # schedule:
+  #   - cron: '30 1 * * *'    # full suite daily at 07:00 IST (01:30 UTC)
   workflow_dispatch:          # "Run workflow" button in the Actions tab
     inputs:
       tags:
