@@ -85,6 +85,22 @@ public class CalculatorPage extends BasePage {
                 .orElse(l.isEmpty() ? "" : l.get(0).getAttribute("textContent").trim());
     }
 
+    // ---------- FD compounding (segmented buttons: Yearly / Half-Yearly / Quarterly / Monthly) ----------
+    private By segment(String name) {
+        return By.xpath("//button[contains(@class,'calc-segmented__item') and normalize-space()='" + name + "']");
+    }
+
+    public void chooseSegment(String name) {
+        click(segment(name));
+        pause(800);
+    }
+
+    /** Text of the active segmented button, e.g. "Yearly". */
+    public String getActiveSegment() {
+        return driver.findElements(By.cssSelector(".calc-segmented__item.is-active")).stream()
+                .map(e -> e.getText().trim()).findFirst().orElse("");
+    }
+
     public double getAmount(String text) {
         return NumberUtils.parseAmount(text);
     }
